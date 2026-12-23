@@ -430,6 +430,23 @@
     - IDR CAD
     - AUD AUD
 #
+- module: CurrencyRates/ExchangeratesDev.pm
+  state: working
+  Added: 2026-12-23
+  changed: ~
+  removed: ~
+  urls: https://api.exchangerates.dev/v1/rates/{CURRENCYCODE}/{CURRENCYCODE}?decimal_places=15
+  apikey: true
+  notes: |
+    Daily fiat reference rates; the key is sent in the X-API-Key header.
+    Free plan available. Running test file requires TEST_EXCHANGERATESDEV_API_KEY environment variable.
+  testfile: currency.t
+  testcases:
+    - USD EUR
+    - GBP IDR
+    - IDR CAD
+    - AUD AUD
+#
 - module: CurrencyRates/FinanceAPI.pm
   state: working
   Added: 2024-10-04
