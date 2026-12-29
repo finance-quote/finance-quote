@@ -55,6 +55,7 @@ use vars qw/@ISA @EXPORT @EXPORT_OK @EXPORT_TAGS
     AlphaVantage
     CurrencyFreaks
     ECB
+    ExchangeratesDev
     FinanceAPI
     Fixer
     Frankfurter
@@ -1705,6 +1706,7 @@ http://www.gnucash.org/
   Finance::Quote::CurrencyRates::AlphaVantage,
   Finance::Quote::CurrencyRates::CurrencyFreaks,
   Finance::Quote::CurrencyRates::ECB,
+  Finance::Quote::CurrencyRates::ExchangeratesDev,
   Finance::Quote::CurrencyRates::FinanceAPI,
   Finance::Quote::CurrencyRates::Fixer,
   Finance::Quote::CurrencyRates::Frankfurter,
